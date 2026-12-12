@@ -1,0 +1,69 @@
+{
+  "user": "vwillcox",
+  "name": "Vincent Willcox",
+  "tagline": "Code, Raspberry Pi and Python. Respect for all!",
+  "location": "Colchester, UK",
+  "site": "blog.talktech.info",
+  "blog_feed": "https://blog.talktech.info/feed.xml",
+
+  "now_count": 6,
+  "blog_count": 4,
+  "release_days": 90,
+  "release_count": 4,
+  "now_exclude": ["vwillcox"],
+
+  "groups": [
+    {
+      "title": "🖼️ HomeCanvas",
+      "items": [
+        ["HomeCanvas", "Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall"],
+        ["HomeCanvas-Widgets", "Add-on widgets you install from the panel's editor"],
+        ["StreamerDeck", "A Stream Deck for Linux whose keys live on a HomeCanvas panel"]
+      ]
+    },
+    {
+      "title": "🐧 Omarchy & the desktop",
+      "items": [
+        ["omarchy-stargate-sg1-theme", "Gate-room wallpaper that dials out, kawooshes and irises"],
+        ["omarchy-stargate-sg1-extras", "Dialing-computer bar, synced wallpaper and build tools"],
+        ["ffclaude", "Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat"],
+        ["SGateTheme-Zen", "Zen Browser dressed as a dialing-computer console"]
+      ]
+    },
+    {
+      "title": "🌈 Pimoroni & tiny screens",
+      "items": [
+        ["artmatrix-my-plugins", "Art Matrix plugins: self-playing games, weather scenes, a Santa tracker"],
+        ["artmatrix-railclock", "The time inside two rings of sweeping chevrons"],
+        ["statsbadge-railclock", "The same Rail Clock on a Tufty 2350 badge"],
+        ["MacStatP", "Mac hardware monitor on a 480×480 Presto panel"],
+        ["BuddyPresto", "A Claude desk pet that answers permission prompts by touch"],
+        ["corn-o-clock", "Wi-Fi desk clock for the Pico Unicorn Pack"]
+      ]
+    },
+    {
+      "title": "🦀 Rust & experiments",
+      "items": [
+        ["stereowright", "Photos and videos to VR stereo 3D with a local depth model"],
+        ["RustyAmiga", "Amiga emulator in Rust: A1000 to A4000T and CD32"],
+        ["socialcord", "Experimental self-hosted group chat over ActivityPub"]
+      ]
+    },
+    {
+      "title": "📺 TV & phone",
+      "items": [
+        ["myTv", "Google TV-style home screen for the Streamer, LCARS theme"],
+        ["TTLauncher", "Skinnable home screen for the Galaxy Z Fold 6"]
+      ]
+    },
+    {
+      "title": "🗄️ Older favourites",
+      "items": [
+        ["speedtest-cron", "Hourly speed tests, emailed to you"],
+        ["Inky-Impression-Weather-Station", "OpenWeather forecasts on an Inky Impression"],
+        ["papirus-netapp", "A network test appliance on a PaPiRus e-paper HAT"],
+        ["GU_WeatherClock", "Weather and a clock on the Galactic Unicorn"]
+      ]
+    }
+  ]
+}
