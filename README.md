@@ -21,11 +21,11 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a><br><sub>Python</sub></td><td>Claude for Zen / Firefox: let Claude Code drive your browser over MCP, plus a sidebar chat on your Claude…<br><sub>↳ <a href="https://github.com/vwillcox/ffclaude/commit/517d07e43750d9c8aac083d3907ff04d913b601e">tabs_context marks the tabs the user stopped</a></sub></td><td align="right"><sub>12&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/92e42eda9f1fd068a4062567344379f2669cc013">Add CheerLights Scenes</a></sub></td><td align="right"><sub>12&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a><br><sub>Python</sub></td><td>Claude for Zen / Firefox: let Claude Code drive your browser over MCP, plus a sidebar chat on your Claude…<br><sub>↳ <a href="https://github.com/vwillcox/ffclaude/commit/e74bcb9c5308c11bf3b1368ad0c5dbf5caaed45a">Dependabot for the pinned GitHub Actions: monthly, one pull request…</a></sub></td><td align="right"><sub>12&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a><br><sub>QML</sub></td><td>Optional extras for the Stargate SG-1 Omarchy theme: SGC dialing-computer bar, synced gate wallpaper, build…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras/commit/aafdaaac6c1f056326edaf462b2d14dec7732561">Add the SGC startup cover: walk through the gate into the desktop</a></sub></td><td align="right"><sub>11&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: an Immich photo frame, a dashboard of nearly 40…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/941bef509aaf96a796c8c3f100cc3cfa51b7be43">GIFs play in the photo viewer and the slideshow</a></sub></td><td align="right"><sub>9&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a></td><td>Stargate SG-1 theme for Omarchy: an animated gate-room wallpaper that dials out, kawooshes and irises, plus…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme/commit/0eeddebf9f8ee216a7d5360ee3bca81849cf6255">README: note Omarchy 4.6 support</a></sub></td><td align="right"><sub>6&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/96cad90c7453893c6e9d70f93587d36214c6ecc8">Add Now Playing Plus</a></sub></td><td align="right"><sub>29&nbsp;Nov</sub></td></tr>
 <tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/4a6914426ba097c98e8a5c099b20b33f03f73f41">Built against HomeCanvas addon-abilities while 2.1 is out for testing</a></sub></td><td align="right"><sub>29&nbsp;Nov</sub></td></tr>
 </table>
 <!-- now:end -->
@@ -52,7 +52,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 </td></tr>
 <tr><td valign="top" width="50%">
 <h4>🌈 Pimoroni &amp; tiny screens</h4>
-<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>🟡</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
+<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>🟢</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
 <a href="https://github.com/vwillcox/artmatrix-railclock"><b>artmatrix-railclock</b></a> <sub>🟡</sub><br><sub>The time inside two rings of sweeping chevrons</sub><br>
 <a href="https://github.com/vwillcox/statsbadge-railclock"><b>statsbadge-railclock</b></a> <sub>🟡</sub><br><sub>The same Rail Clock on a Tufty 2350 badge</sub><br>
 <a href="https://github.com/vwillcox/MacStatP"><b>MacStatP</b></a> <sub>★&nbsp;4</sub><br><sub>Mac hardware monitor on a 480×480 Presto panel</sub><br>
@@ -119,5 +119,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 12 Dec 2026, 10:31 UTC</sub>
+<sub>Refreshed by a GitHub Action · 13 Dec 2026, 04:40 UTC</sub>
 <!-- updated:end --></p>
