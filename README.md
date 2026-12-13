@@ -23,17 +23,17 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/7f851f7de98f345d49665bcad4515aba6a22a330">Immich is optional: its tiles say so calmly, and ask it nothing</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/5cdf89210d79a47e38ef4ee53971602418d6b30f">Review fixes for 2.1.1</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a><br><sub>Rust</sub></td><td>A Stream Deck for Linux whose keys are on a HomeCanvas panel: the computer&#x27;s app (daemon + editor). The…<br><sub>↳ <a href="https://github.com/vwillcox/StreamerDeck/commit/c67a6138be1ab4cbf68a5c7c1d3cf298f7f5ea48">A Note Taker key, run by the panel</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: an Immich photo frame, a dashboard of nearly 40…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/debc85ae297ee134a0753569a592363955e05ae8">Add requirements.txt for voice control and homecanvas-links</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/.github"><b>.github</b></a></td><td>Default community health files for my repositories<br><sub>↳ <a href="https://github.com/vwillcox/.github/commit/045a628827d1349436cc57734911211910d9c039">Add default FUNDING.yml for the Sponsor button</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/TTLauncher"><b>TTLauncher</b></a><br><sub>Kotlin</sub></td><td>A skinnable home screen for the Galaxy Z Fold 6, in Kotlin and Jetpack Compose<br><sub>↳ <a href="https://github.com/vwillcox/TTLauncher/commit/71399c88e1198a76b33a827575dbb7cca459864e">Submit Gradle dependencies to GitHub&#x27;s dependency graph</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a><br><sub>Kotlin</sub></td><td>A Google TV-style home screen for the Google TV Streamer, with an LCARS theme<br><sub>↳ <a href="https://github.com/vwillcox/myTv/commit/f2644a2e834f6b95145f274b5d3f9205d4c27200">Submit Gradle dependencies to GitHub; list tools&#x27; Python packages</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
 <!-- releases:start -->
-🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/ffclaude/releases/tag/v0.0.4"><code>ffclaude v0.0.4</code></a>&nbsp;<sub>12 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.0-alpha.1"><code>HomeCanvas v2.1.0-alpha.1</code></a>&nbsp;<sub>29 Nov</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/statsbadge-railclock/releases/tag/v0.1.1"><code>statsbadge-railclock v0.1.1</code></a>&nbsp;<sub>14 Nov</sub>
+🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.1"><code>HomeCanvas v2.1.1</code></a>&nbsp;<sub>13 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/statsbadge-railclock/releases/tag/v0.1.1"><code>statsbadge-railclock v0.1.1</code></a>&nbsp;<sub>14 Nov</sub>
 <!-- releases:end -->
 
 ### 🧰 Things I build
@@ -46,7 +46,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 </td><td valign="top" width="50%">
 <h4>🖼️ HomeCanvas</h4>
 <a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;4 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
-<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟡</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟢</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
 <a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟢</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
 </td></tr>
 <tr><td valign="top" width="50%">
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 13 Dec 2026, 13:51 UTC</sub>
+<sub>Refreshed by a GitHub Action · 13 Dec 2026, 21:56 UTC</sub>
 <!-- updated:end --></p>
