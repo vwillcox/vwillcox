@@ -14,6 +14,12 @@
 
   "groups": [
     {
+      "title": "🚇 Maps & history",
+      "items": [
+        ["tube-time-machine", "The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)"]
+      ]
+    },
+    {
       "title": "🖼️ HomeCanvas",
       "items": [
         ["HomeCanvas", "Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall"],
