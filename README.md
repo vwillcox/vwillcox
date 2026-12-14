@@ -54,10 +54,10 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟡</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a> <sub>🟢</sub><br><sub>Dialing-computer bar, synced wallpaper and build tools</sub><br>
 <a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a> <sub>🟢</sub><br><sub>Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat</sub><br>
-<a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a><br><sub>Zen Browser dressed as a dialing-computer console</sub>
+<a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
 </td><td valign="top" width="50%">
 <h4>🌈 Pimoroni &amp; tiny screens</h4>
-<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>🟢</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
+<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>★&nbsp;1 🟢</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
 <a href="https://github.com/vwillcox/artmatrix-railclock"><b>artmatrix-railclock</b></a> <sub>🟢</sub><br><sub>The time inside two rings of sweeping chevrons</sub><br>
 <a href="https://github.com/vwillcox/statsbadge-railclock"><b>statsbadge-railclock</b></a> <sub>🟢</sub><br><sub>The same Rail Clock on a Tufty 2350 badge</sub><br>
 <a href="https://github.com/vwillcox/MacStatP"><b>MacStatP</b></a> <sub>★&nbsp;4 🟢</sub><br><sub>Mac hardware monitor on a 480×480 Presto panel</sub><br>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 13 Dec 2026, 21:56 UTC</sub>
+<sub>Refreshed by a GitHub Action · 14 Dec 2026, 14:30 UTC</sub>
 <!-- updated:end --></p>
