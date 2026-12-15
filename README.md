@@ -23,8 +23,8 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/afe89c7517790a2b70177e6c8c81ac8598bd5bfa">Translations: people&#x27;s packs beside the AI&#x27;s, and how to contribute</a></sub></td><td align="right"><sub>15&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/7f851f7de98f345d49665bcad4515aba6a22a330">Immich is optional: its tiles say so calmly, and ask it nothing</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/5cdf89210d79a47e38ef4ee53971602418d6b30f">Review fixes for 2.1.1</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a><br><sub>Rust</sub></td><td>A Stream Deck for Linux whose keys are on a HomeCanvas panel: the computer&#x27;s app (daemon + editor). The…<br><sub>↳ <a href="https://github.com/vwillcox/StreamerDeck/commit/c67a6138be1ab4cbf68a5c7c1d3cf298f7f5ea48">A Note Taker key, run by the panel</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/.github"><b>.github</b></a></td><td>Default community health files for my repositories<br><sub>↳ <a href="https://github.com/vwillcox/.github/commit/045a628827d1349436cc57734911211910d9c039">Add default FUNDING.yml for the Sponsor button</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
@@ -45,7 +45,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟢</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
 </td><td valign="top" width="50%">
 <h4>🖼️ HomeCanvas</h4>
-<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;4 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
 <a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟢</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
 <a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟢</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
 </td></tr>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 14 Dec 2026, 14:30 UTC</sub>
+<sub>Refreshed by a GitHub Action · 15 Dec 2026, 14:09 UTC</sub>
 <!-- updated:end --></p>
