@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-labelledby="t d">
 <title id="t">Vincent Willcox</title>
-<desc id="d">Code, Raspberry Pi and Python. Respect for all! NOW: HomeCanvas · Self-hosted wall or desktop display for… · YEAR: 855 contributions · 80 active days · 63 public repos · BASE: Colchester, UK · blog.talktech.info</desc>
+<desc id="d">Code, Raspberry Pi and Python. Respect for all! NOW: HomeCanvas · Self-hosted wall or desktop display for… · YEAR: 879 contributions · 80 active days · 63 public repos · BASE: Colchester, UK · blog.talktech.info</desc>
 <style>
 .c1,.c2{fill:none;stroke:#262d36;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .c1{animation:sweep1 3.6s linear infinite}
@@ -24,5 +24,5 @@
 <text x="260" y="66" class="name">Vincent Willcox</text>
 <text x="261" y="94" class="tag">Code, Raspberry Pi and Python. Respect for all!</text>
 <line x1="262" y1="113" x2="864" y2="113" stroke="#30363d"/>
-<text x="262" y="142" class="lbl">NOW</text><text x="318" y="142" class="val">HomeCanvas · Self-hosted wall or desktop display for…</text><text x="262" y="166" class="lbl">YEAR</text><text x="318" y="166" class="val">855 contributions · 80 active days · 63 public repos</text><text x="262" y="190" class="lbl">BASE</text><text x="318" y="190" class="val">Colchester, UK · blog.talktech.info</text><text x="262" y="214" class="lbl">~ $<tspan class="cur" dx="6">█</tspan></text>
+<text x="262" y="142" class="lbl">NOW</text><text x="318" y="142" class="val">HomeCanvas · Self-hosted wall or desktop display for…</text><text x="262" y="166" class="lbl">YEAR</text><text x="318" y="166" class="val">879 contributions · 80 active days · 63 public repos</text><text x="262" y="190" class="lbl">BASE</text><text x="318" y="190" class="val">Colchester, UK · blog.talktech.info</text><text x="262" y="214" class="lbl">~ $<tspan class="cur" dx="6">█</tspan></text>
 </svg>
