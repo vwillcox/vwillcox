@@ -53,7 +53,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <h4>🐧 Omarchy &amp; the desktop</h4>
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟡</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a> <sub>🟢</sub><br><sub>Dialing-computer bar, synced wallpaper and build tools</sub><br>
-<a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a> <sub>🟢</sub><br><sub>Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat</sub><br>
+<a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a> <sub>🟡</sub><br><sub>Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat</sub><br>
 <a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
 </td><td valign="top" width="50%">
 <h4>🌈 Pimoroni &amp; tiny screens</h4>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 17 Dec 2026, 22:15 UTC</sub>
+<sub>Refreshed by a GitHub Action · 19 Dec 2026, 12:30 UTC</sub>
 <!-- updated:end --></p>
