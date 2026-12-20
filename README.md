@@ -23,17 +23,17 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/270fa1d47a1d9488c8b7e6c0660c5c9b87d7e576">Seaside 0.3.1: the gull flaps as it flies</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/d7ccd9bf78cc609916a4ada0eb716313adaa1749">Seaside 0.3.1: the gull flaps as it flies</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/1def7e37547572e6fef06fbfe201a9f5c235ef74">Note taker 1.0.1: &quot;HomeCanvas&quot; in its pages&#x27; tabs</a></sub></td><td align="right"><sub>17&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/11028c3bd20abcea61e840f830f7339d0100932f">CheerLights 1.1.0: its words in the British source, the catalogue and…</a></sub></td><td align="right"><sub>17&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a><br><sub>Rust</sub></td><td>A Stream Deck for Linux whose keys are on a HomeCanvas panel: the computer&#x27;s app (daemon + editor). The…<br><sub>↳ <a href="https://github.com/vwillcox/StreamerDeck/commit/c67a6138be1ab4cbf68a5c7c1d3cf298f7f5ea48">A Note Taker key, run by the panel</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/.github"><b>.github</b></a></td><td>Default community health files for my repositories<br><sub>↳ <a href="https://github.com/vwillcox/.github/commit/045a628827d1349436cc57734911211910d9c039">Add default FUNDING.yml for the Sponsor button</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/TTLauncher"><b>TTLauncher</b></a><br><sub>Kotlin</sub></td><td>A skinnable home screen for the Galaxy Z Fold 6, in Kotlin and Jetpack Compose<br><sub>↳ <a href="https://github.com/vwillcox/TTLauncher/commit/71399c88e1198a76b33a827575dbb7cca459864e">Submit Gradle dependencies to GitHub&#x27;s dependency graph</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
 <!-- releases:start -->
-🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2-b"><code>HomeCanvas v2.1.2-b</code></a>&nbsp;<sub>16 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/statsbadge-railclock/releases/tag/v0.1.1"><code>statsbadge-railclock v0.1.1</code></a>&nbsp;<sub>14 Nov</sub>
+🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2-b"><code>HomeCanvas v2.1.2-b</code></a>&nbsp;<sub>16 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub>
 <!-- releases:end -->
 
 ### 🧰 Things I build
@@ -52,32 +52,32 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <tr><td valign="top" width="50%">
 <h4>🐧 Omarchy &amp; the desktop</h4>
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟡</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
-<a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a> <sub>🟢</sub><br><sub>Dialing-computer bar, synced wallpaper and build tools</sub><br>
+<a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a> <sub>🟡</sub><br><sub>Dialing-computer bar, synced wallpaper and build tools</sub><br>
 <a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a> <sub>🟡</sub><br><sub>Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat</sub><br>
 <a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
 </td><td valign="top" width="50%">
 <h4>🌈 Pimoroni &amp; tiny screens</h4>
 <a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>★&nbsp;1 🟢</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
-<a href="https://github.com/vwillcox/artmatrix-railclock"><b>artmatrix-railclock</b></a> <sub>🟢</sub><br><sub>The time inside two rings of sweeping chevrons</sub><br>
-<a href="https://github.com/vwillcox/statsbadge-railclock"><b>statsbadge-railclock</b></a> <sub>🟢</sub><br><sub>The same Rail Clock on a Tufty 2350 badge</sub><br>
-<a href="https://github.com/vwillcox/MacStatP"><b>MacStatP</b></a> <sub>★&nbsp;4 🟢</sub><br><sub>Mac hardware monitor on a 480×480 Presto panel</sub><br>
-<a href="https://github.com/vwillcox/BuddyPresto"><b>BuddyPresto</b></a> <sub>★&nbsp;1 🟢</sub><br><sub>A Claude desk pet that answers permission prompts by touch</sub><br>
-<a href="https://github.com/vwillcox/corn-o-clock"><b>corn-o-clock</b></a> <sub>🟢</sub><br><sub>Wi-Fi desk clock for the Pico Unicorn Pack</sub>
+<a href="https://github.com/vwillcox/artmatrix-railclock"><b>artmatrix-railclock</b></a> <sub>🟡</sub><br><sub>The time inside two rings of sweeping chevrons</sub><br>
+<a href="https://github.com/vwillcox/statsbadge-railclock"><b>statsbadge-railclock</b></a> <sub>🟡</sub><br><sub>The same Rail Clock on a Tufty 2350 badge</sub><br>
+<a href="https://github.com/vwillcox/MacStatP"><b>MacStatP</b></a> <sub>★&nbsp;4 🟡</sub><br><sub>Mac hardware monitor on a 480×480 Presto panel</sub><br>
+<a href="https://github.com/vwillcox/BuddyPresto"><b>BuddyPresto</b></a> <sub>★&nbsp;1 🟡</sub><br><sub>A Claude desk pet that answers permission prompts by touch</sub><br>
+<a href="https://github.com/vwillcox/corn-o-clock"><b>corn-o-clock</b></a> <sub>🟡</sub><br><sub>Wi-Fi desk clock for the Pico Unicorn Pack</sub>
 </td></tr>
 <tr><td valign="top" width="50%">
 <h4>🦀 Rust &amp; experiments</h4>
-<a href="https://github.com/vwillcox/stereowright"><b>stereowright</b></a> <sub>🟢</sub><br><sub>Photos and videos to VR stereo 3D with a local depth model</sub><br>
+<a href="https://github.com/vwillcox/stereowright"><b>stereowright</b></a> <sub>🟡</sub><br><sub>Photos and videos to VR stereo 3D with a local depth model</sub><br>
 <a href="https://github.com/vwillcox/RustyAmiga"><b>RustyAmiga</b></a><br><sub>Amiga emulator in Rust: A1000 to A4000T and CD32</sub><br>
 <a href="https://github.com/vwillcox/socialcord"><b>socialcord</b></a> <sub>🟡</sub><br><sub>Experimental self-hosted group chat over ActivityPub</sub>
 </td><td valign="top" width="50%">
 <h4>📺 TV &amp; phone</h4>
-<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a> <sub>🟢</sub><br><sub>Google TV-style home screen for the Streamer, LCARS theme</sub><br>
-<a href="https://github.com/vwillcox/TTLauncher"><b>TTLauncher</b></a> <sub>🟢</sub><br><sub>Skinnable home screen for the Galaxy Z Fold 6</sub>
+<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a> <sub>🟡</sub><br><sub>Google TV-style home screen for the Streamer, LCARS theme</sub><br>
+<a href="https://github.com/vwillcox/TTLauncher"><b>TTLauncher</b></a> <sub>🟡</sub><br><sub>Skinnable home screen for the Galaxy Z Fold 6</sub>
 </td></tr>
 <tr><td valign="top" colspan="2">
 <h4>🗄️ Older favourites</h4>
 <a href="https://github.com/vwillcox/speedtest-cron"><b>speedtest-cron</b></a> <sub>★&nbsp;40</sub><br><sub>Hourly speed tests, emailed to you</sub><br>
-<a href="https://github.com/vwillcox/Inky-Impression-Weather-Station"><b>Inky-Impression-Weather-Station</b></a> <sub>★&nbsp;19 🟢</sub><br><sub>OpenWeather forecasts on an Inky Impression</sub><br>
+<a href="https://github.com/vwillcox/Inky-Impression-Weather-Station"><b>Inky-Impression-Weather-Station</b></a> <sub>★&nbsp;19 🟡</sub><br><sub>OpenWeather forecasts on an Inky Impression</sub><br>
 <a href="https://github.com/vwillcox/papirus-netapp"><b>papirus-netapp</b></a> <sub>★&nbsp;10</sub><br><sub>A network test appliance on a PaPiRus e-paper HAT</sub><br>
 <a href="https://github.com/vwillcox/GU_WeatherClock"><b>GU_WeatherClock</b></a> <sub>★&nbsp;5</sub><br><sub>Weather and a clock on the Galactic Unicorn</sub>
 </td></tr>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 19 Dec 2026, 12:30 UTC</sub>
+<sub>Refreshed by a GitHub Action · 20 Dec 2026, 12:36 UTC</sub>
 <!-- updated:end --></p>
