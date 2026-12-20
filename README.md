@@ -23,17 +23,17 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/270fa1d47a1d9488c8b7e6c0660c5c9b87d7e576">Seaside 0.3.1: the gull flaps as it flies</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/d7ccd9bf78cc609916a4ada0eb716313adaa1749">Seaside 0.3.1: the gull flaps as it flies</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/af1a1dba383972d6726cbae3457f1d38ce33ed3f">Routine seasons: their words in the AI packs, and in 2.1.2&#x27;s changelog</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/c2ab16e88392d25dfa106136465c75fdec9f858f">CheerLights at once on the custom firmware, every 15 s elsewhere…</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/e292c6aed72a8417e6c07f884e6e804b97c23938">CheerLights: colour changes picked up at once, or every 15 s</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/1def7e37547572e6fef06fbfe201a9f5c235ef74">Note taker 1.0.1: &quot;HomeCanvas&quot; in its pages&#x27; tabs</a></sub></td><td align="right"><sub>17&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/11028c3bd20abcea61e840f830f7339d0100932f">CheerLights 1.1.0: its words in the British source, the catalogue and…</a></sub></td><td align="right"><sub>17&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a><br><sub>Rust</sub></td><td>A Stream Deck for Linux whose keys are on a HomeCanvas panel: the computer&#x27;s app (daemon + editor). The…<br><sub>↳ <a href="https://github.com/vwillcox/StreamerDeck/commit/c67a6138be1ab4cbf68a5c7c1d3cf298f7f5ea48">A Note Taker key, run by the panel</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a><br><sub>Rust</sub></td><td>A Stream Deck for Linux whose keys are on a HomeCanvas panel: the computer&#x27;s app (daemon + editor). The…<br><sub>↳ <a href="https://github.com/vwillcox/StreamerDeck/commit/c67a6138be1ab4cbf68a5c7c1d3cf298f7f5ea48">A Note Taker key, run by the panel</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
 <!-- releases:start -->
-🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2-b"><code>HomeCanvas v2.1.2-b</code></a>&nbsp;<sub>16 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub>
+🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2"><code>HomeCanvas v2.1.2</code></a>&nbsp;<sub>20 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub>
 <!-- releases:end -->
 
 ### 🧰 Things I build
@@ -42,12 +42,12 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <table>
 <tr><td valign="top" width="50%">
 <h4>🚇 Maps &amp; history</h4>
-<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟢</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
+<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟡</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
 </td><td valign="top" width="50%">
 <h4>🖼️ HomeCanvas</h4>
 <a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
 <a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟢</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
-<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟢</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
+<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟡</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
 </td></tr>
 <tr><td valign="top" width="50%">
 <h4>🐧 Omarchy &amp; the desktop</h4>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 20 Dec 2026, 12:36 UTC</sub>
+<sub>Refreshed by a GitHub Action · 20 Dec 2026, 21:45 UTC</sub>
 <!-- updated:end --></p>
