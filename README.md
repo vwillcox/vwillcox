@@ -23,12 +23,12 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a></td><td>Stargate SG-1 theme for Omarchy: an animated gate-room wallpaper that dials out, kawooshes and irises, plus…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme/commit/db4febbe2e299e1e1ba3420796c24f2ec17e2418">Replace the wallpaper preview with a screenshot of the theme in use</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/1def7e37547572e6fef06fbfe201a9f5c235ef74">Note taker 1.0.1: &quot;HomeCanvas&quot; in its pages&#x27; tabs</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/af1a1dba383972d6726cbae3457f1d38ce33ed3f">Routine seasons: their words in the AI packs, and in 2.1.2&#x27;s changelog</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/c2ab16e88392d25dfa106136465c75fdec9f858f">CheerLights at once on the custom firmware, every 15 s elsewhere…</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/e292c6aed72a8417e6c07f884e6e804b97c23938">CheerLights: colour changes picked up at once, or every 15 s</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/1def7e37547572e6fef06fbfe201a9f5c235ef74">Note taker 1.0.1: &quot;HomeCanvas&quot; in its pages&#x27; tabs</a></sub></td><td align="right"><sub>17&nbsp;Dec</sub></td></tr>
 <tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a><br><sub>Rust</sub></td><td>A Stream Deck for Linux whose keys are on a HomeCanvas panel: the computer&#x27;s app (daemon + editor). The…<br><sub>↳ <a href="https://github.com/vwillcox/StreamerDeck/commit/c67a6138be1ab4cbf68a5c7c1d3cf298f7f5ea48">A Note Taker key, run by the panel</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>13&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
@@ -51,7 +51,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 </td></tr>
 <tr><td valign="top" width="50%">
 <h4>🐧 Omarchy &amp; the desktop</h4>
-<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟡</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
+<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟢</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a> <sub>🟡</sub><br><sub>Dialing-computer bar, synced wallpaper and build tools</sub><br>
 <a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a> <sub>🟡</sub><br><sub>Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat</sub><br>
 <a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 20 Dec 2026, 21:45 UTC</sub>
+<sub>Refreshed by a GitHub Action · 21 Dec 2026, 15:46 UTC</sub>
 <!-- updated:end --></p>
