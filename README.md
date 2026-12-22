@@ -68,7 +68,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <h4>🦀 Rust &amp; experiments</h4>
 <a href="https://github.com/vwillcox/stereowright"><b>stereowright</b></a> <sub>🟡</sub><br><sub>Photos and videos to VR stereo 3D with a local depth model</sub><br>
 <a href="https://github.com/vwillcox/RustyAmiga"><b>RustyAmiga</b></a><br><sub>Amiga emulator in Rust: A1000 to A4000T and CD32</sub><br>
-<a href="https://github.com/vwillcox/socialcord"><b>socialcord</b></a> <sub>🟡</sub><br><sub>Experimental self-hosted group chat over ActivityPub</sub>
+<a href="https://github.com/vwillcox/socialcord"><b>socialcord</b></a><br><sub>Experimental self-hosted group chat over ActivityPub</sub>
 </td><td valign="top" width="50%">
 <h4>📺 TV &amp; phone</h4>
 <a href="https://github.com/vwillcox/myTv"><b>myTv</b></a> <sub>🟡</sub><br><sub>Google TV-style home screen for the Streamer, LCARS theme</sub><br>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 22 Dec 2026, 00:48 UTC</sub>
+<sub>Refreshed by a GitHub Action · 22 Dec 2026, 23:18 UTC</sub>
 <!-- updated:end --></p>
