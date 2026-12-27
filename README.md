@@ -27,8 +27,8 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/965d88db0cced2473394166c6c4eee7ba2725dac">American spelling: placeholders keep their names</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/e199a6fcc0a782ea6f71686b1a3290386c4cf060">Update PC stats widget to 0.5.1 after PR #14 review</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a></td><td>Stargate SG-1 theme for Omarchy: an animated gate-room wallpaper that dials out, kawooshes and irises, plus…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme/commit/db4febbe2e299e1e1ba3420796c24f2ec17e2418">Replace the wallpaper preview with a screenshot of the theme in use</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/c2ab16e88392d25dfa106136465c75fdec9f858f">CheerLights at once on the custom firmware, every 15 s elsewhere…</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/e292c6aed72a8417e6c07f884e6e804b97c23938">CheerLights: colour changes picked up at once, or every 15 s</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/c2ab16e88392d25dfa106136465c75fdec9f858f">CheerLights at once on the custom firmware, every 15 s elsewhere…</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/e292c6aed72a8417e6c07f884e6e804b97c23938">CheerLights: colour changes picked up at once, or every 15 s</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
@@ -57,7 +57,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
 </td><td valign="top" width="50%">
 <h4>🌈 Pimoroni &amp; tiny screens</h4>
-<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>★&nbsp;1 🟢</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
+<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>★&nbsp;1 🟡</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
 <a href="https://github.com/vwillcox/artmatrix-railclock"><b>artmatrix-railclock</b></a> <sub>🟡</sub><br><sub>The time inside two rings of sweeping chevrons</sub><br>
 <a href="https://github.com/vwillcox/statsbadge-railclock"><b>statsbadge-railclock</b></a> <sub>🟡</sub><br><sub>The same Rail Clock on a Tufty 2350 badge</sub><br>
 <a href="https://github.com/vwillcox/MacStatP"><b>MacStatP</b></a> <sub>★&nbsp;4 🟡</sub><br><sub>Mac hardware monitor on a 480×480 Presto panel</sub><br>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 26 Dec 2026, 13:26 UTC</sub>
+<sub>Refreshed by a GitHub Action · 27 Dec 2026, 22:27 UTC</sub>
 <!-- updated:end --></p>
