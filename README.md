@@ -24,9 +24,9 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a><br><sub>QML</sub></td><td>Optional extras for the Stargate SG-1 Omarchy theme: SGC dialing-computer bar, synced gate wallpaper, build…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras/commit/023fb0a1b5528af518cde783716b6b730cb74731">Rebuild the SGC bar after every Omarchy update</a></sub></td><td align="right"><sub>26&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/965d88db0cced2473394166c6c4eee7ba2725dac">American spelling: placeholders keep their names</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/e199a6fcc0a782ea6f71686b1a3290386c4cf060">Update PC stats widget to 0.5.1 after PR #14 review</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a></td><td>Stargate SG-1 theme for Omarchy: an animated gate-room wallpaper that dials out, kawooshes and irises, plus…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme/commit/db4febbe2e299e1e1ba3420796c24f2ec17e2418">Replace the wallpaper preview with a screenshot of the theme in use</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/965d88db0cced2473394166c6c4eee7ba2725dac">American spelling: placeholders keep their names</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/e199a6fcc0a782ea6f71686b1a3290386c4cf060">Update PC stats widget to 0.5.1 after PR #14 review</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
+<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a></td><td>Stargate SG-1 theme for Omarchy: an animated gate-room wallpaper that dials out, kawooshes and irises, plus…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme/commit/db4febbe2e299e1e1ba3420796c24f2ec17e2418">Replace the wallpaper preview with a screenshot of the theme in use</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
 <tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/c2ab16e88392d25dfa106136465c75fdec9f858f">CheerLights at once on the custom firmware, every 15 s elsewhere…</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 <tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/e292c6aed72a8417e6c07f884e6e804b97c23938">CheerLights: colour changes picked up at once, or every 15 s</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 </table>
@@ -45,13 +45,13 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟡</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
 </td><td valign="top" width="50%">
 <h4>🖼️ HomeCanvas</h4>
-<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
-<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟢</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟡</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟡</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
 <a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟡</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
 </td></tr>
 <tr><td valign="top" width="50%">
 <h4>🐧 Omarchy &amp; the desktop</h4>
-<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟢</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
+<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a> <sub>🟡</sub><br><sub>Gate-room wallpaper that dials out, kawooshes and irises</sub><br>
 <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a> <sub>🟢</sub><br><sub>Dialing-computer bar, synced wallpaper and build tools</sub><br>
 <a href="https://github.com/vwillcox/ffclaude"><b>ffclaude</b></a> <sub>🟡</sub><br><sub>Let Claude Code drive Zen / Firefox over MCP, plus a sidebar chat</sub><br>
 <a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 27 Dec 2026, 22:27 UTC</sub>
+<sub>Refreshed by a GitHub Action · 28 Dec 2026, 22:41 UTC</sub>
 <!-- updated:end --></p>
