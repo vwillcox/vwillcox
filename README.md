@@ -23,17 +23,17 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ttp"><b>ttp</b></a><br><sub>Rust</sub></td><td>Tunnel-first, post-quantum reverse proxy manager: Cloudflare Tunnel, Let&#x27;s Encrypt DNS-01, keychain secrets…<br><sub>↳ <a href="https://github.com/vwillcox/ttp/commit/0f866d6c3e8429a52ba6ff7a884c7ce02c97a93b">Redirect sites, with a rules editor in the web UI</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ma-24seven-fm"><b>ma-24seven-fm</b></a><br><sub>Python</sub></td><td>24seven.FM&#x27;s five radio stations as a music source for Music Assistant<br><sub>↳ <a href="https://github.com/vwillcox/ma-24seven-fm/commit/471007bab206d167a84f1398ea9f5db589ab5122">24seven.FM for Music Assistant</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a><br><sub>Kotlin</sub></td><td>A Google TV-style home screen for the Google TV Streamer, with an LCARS theme<br><sub>↳ <a href="https://github.com/vwillcox/myTv/commit/f2644a2e834f6b95145f274b5d3f9205d4c27200">Submit Gradle dependencies to GitHub; list tools&#x27; Python packages</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/netthing"><b>netthing</b></a><br><sub>Rust</sub></td><td>Network scanner and monitor for your home: a Rust agent with a web UI, and an Expo mobile app<br><sub>↳ <a href="https://github.com/vwillcox/netthing/commit/7cb9c7121cd00f46d229b17ecc8561d943f533ce">Initial public release</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a><br><sub>QML</sub></td><td>Optional extras for the Stargate SG-1 Omarchy theme: SGC dialing-computer bar, synced gate wallpaper, build…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras/commit/023fb0a1b5528af518cde783716b6b730cb74731">Rebuild the SGC bar after every Omarchy update</a></sub></td><td align="right"><sub>26&nbsp;Dec</sub></td></tr>
 <tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/965d88db0cced2473394166c6c4eee7ba2725dac">American spelling: placeholders keep their names</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/e199a6fcc0a782ea6f71686b1a3290386c4cf060">Update PC stats widget to 0.5.1 after PR #14 review</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme"><b>omarchy-stargate-sg1-theme</b></a></td><td>Stargate SG-1 theme for Omarchy: an animated gate-room wallpaper that dials out, kawooshes and irises, plus…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-theme/commit/db4febbe2e299e1e1ba3420796c24f2ec17e2418">Replace the wallpaper preview with a screenshot of the theme in use</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/c2ab16e88392d25dfa106136465c75fdec9f858f">CheerLights at once on the custom firmware, every 15 s elsewhere…</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/e292c6aed72a8417e6c07f884e6e804b97c23938">CheerLights: colour changes picked up at once, or every 15 s</a></sub></td><td align="right"><sub>20&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
 <!-- releases:start -->
-🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2"><code>HomeCanvas v2.1.2</code></a>&nbsp;<sub>20 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/stereowright/releases/tag/v0.1.0"><code>stereowright v0.1.0</code></a>&nbsp;<sub>14 Nov</sub>
+🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/ma-24seven-fm/releases/tag/v1.0.0"><code>ma-24seven-fm v1.0.0</code></a>&nbsp;<sub>29 Dec</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2"><code>HomeCanvas v2.1.2</code></a>&nbsp;<sub>20 Dec</sub>
 <!-- releases:end -->
 
 ### 🧰 Things I build
@@ -71,7 +71,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/socialcord"><b>socialcord</b></a><br><sub>Experimental self-hosted group chat over ActivityPub</sub>
 </td><td valign="top" width="50%">
 <h4>📺 TV &amp; phone</h4>
-<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a> <sub>🟡</sub><br><sub>Google TV-style home screen for the Streamer, LCARS theme</sub><br>
+<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a> <sub>🟢</sub><br><sub>Google TV-style home screen for the Streamer, LCARS theme</sub><br>
 <a href="https://github.com/vwillcox/TTLauncher"><b>TTLauncher</b></a> <sub>🟡</sub><br><sub>Skinnable home screen for the Galaxy Z Fold 6</sub>
 </td></tr>
 <tr><td valign="top" colspan="2">
@@ -87,10 +87,10 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 ### ✍️ Latest from the blog
 
 <!-- blog:start -->
+- <sub>29 Dec</sub> &nbsp;[AI gave me my creativity back](https://blog.talktech.info/post/ai-gave-me-my-creativity-back)
 - <sub>14 Nov</sub> &nbsp;[Stereowright – Turning My Photos into 3D for the Quest 3](https://blog.talktech.info/post/stereowright)
 - <sub>1 Nov</sub> &nbsp;[24Seven.fm - Music you control for free](https://blog.talktech.info/post/24sevenfm-music-you-control-for-free)
 - <sub>1 Nov</sub> &nbsp;[Make It So – LCARS Comes to My Projects](https://blog.talktech.info/post/lcars)
-- <sub>28 Sep</sub> &nbsp;[Quick Post - Immich - Self-hosted photo and video management solution](https://blog.talktech.info/post/quick-post-immich-self-hosted-photo-and-video-management-solution)
 <!-- blog:end -->
 
 ### 📈 Activity
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 28 Dec 2026, 22:41 UTC</sub>
+<sub>Refreshed by a GitHub Action · 29 Dec 2026, 20:08 UTC</sub>
 <!-- updated:end --></p>
