@@ -23,12 +23,12 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ttp"><b>ttp</b></a><br><sub>Rust</sub></td><td>Tunnel-first, post-quantum reverse proxy manager: Cloudflare Tunnel, Let&#x27;s Encrypt DNS-01, keychain secrets…<br><sub>↳ <a href="https://github.com/vwillcox/ttp/commit/0f866d6c3e8429a52ba6ff7a884c7ce02c97a93b">Redirect sites, with a rules editor in the web UI</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/43a1720379e857221ac40a2a72acf0f7b9f4009b">Update PC stats widget to 0.5.2</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ttp"><b>ttp</b></a><br><sub>Rust</sub></td><td>Tunnel-first, post-quantum reverse proxy manager: Cloudflare Tunnel, Let&#x27;s Encrypt DNS-01, keychain secrets…<br><sub>↳ <a href="https://github.com/vwillcox/ttp/commit/0f866d6c3e8429a52ba6ff7a884c7ce02c97a93b">Redirect sites, with a rules editor in the web UI</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/13c7122ad15a515d7f0df2e82826eec89ff9e44a">PC stats 0.5.2: its two reworded strings in the British source and the…</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/red-on-black-game"><b>red-on-black-game</b></a><br><sub>JavaScript</sub></td><td>Red on Black: Klondike solitaire for Android and the web. No ads, no accounts, plays offline<br><sub>↳ <a href="https://github.com/vwillcox/red-on-black-game/commit/0bc79413efa61b27f4782a5b41b0058d9f8647c2">Red on Black: Klondike solitaire for Android and the web</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ma-24seven-fm"><b>ma-24seven-fm</b></a><br><sub>Python</sub></td><td>24seven.FM&#x27;s five radio stations as a music source for Music Assistant<br><sub>↳ <a href="https://github.com/vwillcox/ma-24seven-fm/commit/471007bab206d167a84f1398ea9f5db589ab5122">24seven.FM for Music Assistant</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/myTv"><b>myTv</b></a><br><sub>Kotlin</sub></td><td>A Google TV-style home screen for the Google TV Streamer, with an LCARS theme<br><sub>↳ <a href="https://github.com/vwillcox/myTv/commit/f2644a2e834f6b95145f274b5d3f9205d4c27200">Submit Gradle dependencies to GitHub; list tools&#x27; Python packages</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/netthing"><b>netthing</b></a><br><sub>Rust</sub></td><td>Network scanner and monitor for your home: a Rust agent with a web UI, and an Expo mobile app<br><sub>↳ <a href="https://github.com/vwillcox/netthing/commit/7cb9c7121cd00f46d229b17ecc8561d943f533ce">Initial public release</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras"><b>omarchy-stargate-sg1-extras</b></a><br><sub>QML</sub></td><td>Optional extras for the Stargate SG-1 Omarchy theme: SGC dialing-computer bar, synced gate wallpaper, build…<br><sub>↳ <a href="https://github.com/vwillcox/omarchy-stargate-sg1-extras/commit/023fb0a1b5528af518cde783716b6b730cb74731">Rebuild the SGC bar after every Omarchy update</a></sub></td><td align="right"><sub>26&nbsp;Dec</sub></td></tr>
-<tr><td>🟡&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/965d88db0cced2473394166c6c4eee7ba2725dac">American spelling: placeholders keep their names</a></sub></td><td align="right"><sub>21&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
@@ -42,11 +42,11 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <table>
 <tr><td valign="top" width="50%">
 <h4>🚇 Maps &amp; history</h4>
-<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟡</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
+<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟢</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
 </td><td valign="top" width="50%">
 <h4>🖼️ HomeCanvas</h4>
-<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟡</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
-<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟡</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟢</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
 <a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟡</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
 </td></tr>
 <tr><td valign="top" width="50%">
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 29 Dec 2026, 20:08 UTC</sub>
+<sub>Refreshed by a GitHub Action · 30 Dec 2026, 19:43 UTC</sub>
 <!-- updated:end --></p>
