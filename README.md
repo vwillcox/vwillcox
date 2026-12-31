@@ -23,12 +23,12 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/f50fd1580771973d6fffbd6864df05b5c1132588">New Year Countdown 0.4.0: fireworks rendered in Blender, coloured by…</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/29da3b9a5d8cb1593d8d47871c96e93d1edcdf42">New Year Countdown 0.4.0: fireworks rendered in Blender, coloured by…</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/43a1720379e857221ac40a2a72acf0f7b9f4009b">Update PC stats widget to 0.5.2</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ttp"><b>ttp</b></a><br><sub>Rust</sub></td><td>Tunnel-first, post-quantum reverse proxy manager: Cloudflare Tunnel, Let&#x27;s Encrypt DNS-01, keychain secrets…<br><sub>↳ <a href="https://github.com/vwillcox/ttp/commit/0f866d6c3e8429a52ba6ff7a884c7ce02c97a93b">Redirect sites, with a rules editor in the web UI</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/13c7122ad15a515d7f0df2e82826eec89ff9e44a">PC stats 0.5.2: its two reworded strings in the British source and the…</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/red-on-black-game"><b>red-on-black-game</b></a><br><sub>JavaScript</sub></td><td>Red on Black: Klondike solitaire for Android and the web. No ads, no accounts, plays offline<br><sub>↳ <a href="https://github.com/vwillcox/red-on-black-game/commit/0bc79413efa61b27f4782a5b41b0058d9f8647c2">Red on Black: Klondike solitaire for Android and the web</a></sub></td><td align="right"><sub>30&nbsp;Dec</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ma-24seven-fm"><b>ma-24seven-fm</b></a><br><sub>Python</sub></td><td>24seven.FM&#x27;s five radio stations as a music source for Music Assistant<br><sub>↳ <a href="https://github.com/vwillcox/ma-24seven-fm/commit/471007bab206d167a84f1398ea9f5db589ab5122">24seven.FM for Music Assistant</a></sub></td><td align="right"><sub>29&nbsp;Dec</sub></td></tr>
 </table>
 <!-- now:end -->
 
@@ -57,7 +57,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/SGateTheme-Zen"><b>SGateTheme-Zen</b></a> <sub>★&nbsp;1</sub><br><sub>Zen Browser dressed as a dialing-computer console</sub>
 </td><td valign="top" width="50%">
 <h4>🌈 Pimoroni &amp; tiny screens</h4>
-<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>★&nbsp;1 🟡</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
+<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a> <sub>★&nbsp;1 🟢</sub><br><sub>Art Matrix plugins: self-playing games, weather scenes, a Santa tracker</sub><br>
 <a href="https://github.com/vwillcox/artmatrix-railclock"><b>artmatrix-railclock</b></a> <sub>🟡</sub><br><sub>The time inside two rings of sweeping chevrons</sub><br>
 <a href="https://github.com/vwillcox/statsbadge-railclock"><b>statsbadge-railclock</b></a> <sub>🟡</sub><br><sub>The same Rail Clock on a Tufty 2350 badge</sub><br>
 <a href="https://github.com/vwillcox/MacStatP"><b>MacStatP</b></a> <sub>★&nbsp;4 🟡</sub><br><sub>Mac hardware monitor on a 480×480 Presto panel</sub><br>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 30 Dec 2026, 19:43 UTC</sub>
+<sub>Refreshed by a GitHub Action · 31 Dec 2026, 06:49 UTC</sub>
 <!-- updated:end --></p>
