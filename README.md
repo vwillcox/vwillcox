@@ -23,17 +23,17 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <!-- now:start -->
 <table>
 <tr><th align="left">Project</th><th align="left">What it is · last change</th><th align="right">Pushed</th></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/13c7122ad15a515d7f0df2e82826eec89ff9e44a">PC stats 0.5.2: its two reworded strings in the British source and the…</a></sub></td><td align="right"><sub>31&nbsp;Dec&nbsp;2026</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/43a1720379e857221ac40a2a72acf0f7b9f4009b">Update PC stats widget to 0.5.2</a></sub></td><td align="right"><sub>31&nbsp;Dec&nbsp;2026</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a><br><sub>Dart</sub></td><td>Widget add-ons for HomeCanvas: download them to your panel from the editor&#x27;s Add-ons page, or build one and…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas-Widgets/commit/3aed486b17c0aac8564a5118f82f6e8499a88583">ttp sites 1.0.1: &quot;went down 3 h ago&quot;, not &quot;since 3 h ago&quot;</a></sub></td><td align="right"><sub>1&nbsp;Jan</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a><br><sub>Dart</sub></td><td>Self-hosted wall or desktop display for Raspberry Pi: a dashboard of nearly 40 widgets you arrange from your…<br><sub>↳ <a href="https://github.com/vwillcox/HomeCanvas/commit/fbff8b6dd02ff1bb4f4057718dd9a774d4bb73b3">ttp sites 1.0.1&#x27;s wording in the British source</a></sub></td><td align="right"><sub>1&nbsp;Jan</sub></td></tr>
+<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ttp"><b>ttp</b></a><br><sub>Rust</sub></td><td>Tunnel-first, post-quantum reverse proxy manager: Cloudflare Tunnel, Let&#x27;s Encrypt DNS-01, keychain secrets…<br><sub>↳ <a href="https://github.com/vwillcox/ttp/commit/4eb147223f968720503d02e36447c4e4ed285f00">Web UI: Traffic pages, with requests per site by hour and country</a></sub></td><td align="right"><sub>1&nbsp;Jan</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-my-plugins"><b>artmatrix-my-plugins</b></a><br><sub>Python</sub></td><td>My plugins for the Pimoroni Art Matrix, installable from the board as a second plugin repository<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-my-plugins/commit/f50fd1580771973d6fffbd6864df05b5c1132588">New Year Countdown 0.4.0: fireworks rendered in Blender, coloured by…</a></sub></td><td align="right"><sub>30&nbsp;Dec&nbsp;2026</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/artmatrix-sources"><b>artmatrix-sources</b></a><br><sub>Python</sub></td><td>Working sources of my Pimoroni Art Matrix plugins (builds artmatrix-my-plugins)<br><sub>↳ <a href="https://github.com/vwillcox/artmatrix-sources/commit/29da3b9a5d8cb1593d8d47871c96e93d1edcdf42">New Year Countdown 0.4.0: fireworks rendered in Blender, coloured by…</a></sub></td><td align="right"><sub>30&nbsp;Dec&nbsp;2026</sub></td></tr>
 <tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a><br><sub>JavaScript</sub></td><td>The London Underground from 1863 to today: every era on a map, historic maps over modern London, and the…<br><sub>↳ <a href="https://github.com/vwillcox/tube-time-machine/commit/d044e8d75ccc993c4340ed2f236d6f15cda7ed33">Plain MIT text in LICENSE; its scope note moves to ATTRIBUTION.md</a></sub></td><td align="right"><sub>30&nbsp;Dec&nbsp;2026</sub></td></tr>
-<tr><td>🟢&nbsp;<a href="https://github.com/vwillcox/ttp"><b>ttp</b></a><br><sub>Rust</sub></td><td>Tunnel-first, post-quantum reverse proxy manager: Cloudflare Tunnel, Let&#x27;s Encrypt DNS-01, keychain secrets…<br><sub>↳ <a href="https://github.com/vwillcox/ttp/commit/0f866d6c3e8429a52ba6ff7a884c7ce02c97a93b">Redirect sites, with a rules editor in the web UI</a></sub></td><td align="right"><sub>30&nbsp;Dec&nbsp;2026</sub></td></tr>
 </table>
 <!-- now:end -->
 
 <!-- releases:start -->
-🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/ma-24seven-fm/releases/tag/v1.0.0"><code>ma-24seven-fm v1.0.0</code></a>&nbsp;<sub>29 Dec 2026</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.1.2"><code>HomeCanvas v2.1.2</code></a>&nbsp;<sub>20 Dec 2026</sub>
+🚀 <b>Fresh releases:</b>&nbsp; <a href="https://github.com/vwillcox/HomeCanvas/releases/tag/v2.2.0"><code>HomeCanvas v2.2.0</code></a>&nbsp;<sub>1 Jan</sub> &nbsp;·&nbsp; <a href="https://github.com/vwillcox/ma-24seven-fm/releases/tag/v1.0.0"><code>ma-24seven-fm v1.0.0</code></a>&nbsp;<sub>29 Dec 2026</sub>
 <!-- releases:end -->
 
 ### 🧰 Things I build
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 1 Jan 2027, 07:14 UTC</sub>
+<sub>Refreshed by a GitHub Action · 1 Jan 2027, 20:02 UTC</sub>
 <!-- updated:end --></p>
