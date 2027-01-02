@@ -45,7 +45,7 @@ I make things with small screens: Raspberry Pi wall panels, Pimoroni gadgets, TV
 <a href="https://github.com/vwillcox/tube-time-machine"><b>tube-time-machine</b></a> <sub>🟢</sub><br><sub>The London Underground from 1863 to today: old maps over modern London and the tunnels at their real depths in 3D. Live demo inside (login demo / demo)</sub>
 </td><td valign="top" width="50%">
 <h4>🖼️ HomeCanvas</h4>
-<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;5 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
+<a href="https://github.com/vwillcox/HomeCanvas"><b>HomeCanvas</b></a> <sub>★&nbsp;6 🟢</sub><br><sub>Immich photo frame, a dashboard of ~40 widgets and a Spotify speaker for a Pi on the wall</sub><br>
 <a href="https://github.com/vwillcox/HomeCanvas-Widgets"><b>HomeCanvas-Widgets</b></a> <sub>🟢</sub><br><sub>Add-on widgets you install from the panel&#x27;s editor</sub><br>
 <a href="https://github.com/vwillcox/StreamerDeck"><b>StreamerDeck</b></a> <sub>🟡</sub><br><sub>A Stream Deck for Linux whose keys live on a HomeCanvas panel</sub>
 </td></tr>
@@ -125,5 +125,5 @@ The chart above is the quick look. For the whole story, I wrote up <a href="http
 </details>
 
 <p align="right"><!-- updated:start -->
-<sub>Refreshed by a GitHub Action · 1 Jan 2027, 20:02 UTC</sub>
+<sub>Refreshed by a GitHub Action · 2 Jan 2027, 06:45 UTC</sub>
 <!-- updated:end --></p>
